@@ -1,0 +1,19 @@
+{
+  "name": "pawhaven",
+  "version": "1.0.0",
+  "description": "PawHaven Full Stack Pet Website",
+  "main": "server/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "keywords": [],
+  "author": "Nila Prasad",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mongoose": "^8.19.3"
+  }
+}
